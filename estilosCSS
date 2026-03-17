@@ -1,0 +1,82 @@
+/* Tipografía y estructura general */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 40px auto;
+    max-width: 850px;
+    line-height: 1.7;
+    background: #f7f7f7;
+    color: #333;
+    padding: 20px;
+}
+
+/* Contenedor principal */
+.resume-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 5px;
+    color: #1a1a1a;
+}
+
+header p {
+    margin: 4px 0;
+    color: #555;
+}
+
+/* Secciones */
+.section {
+    margin-top: 35px;
+}
+
+.section h2 {
+    font-size: 1.4rem;
+    color: #005f99;
+    border-left: 5px solid #0099cc;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+
+/* Items */
+.item {
+    margin-bottom: 20px;
+}
+
+.item h3 {
+    margin-bottom: 3px;
+    font-size: 1.1rem;
+    color: #222;
+}
+
+.item p em {
+    color: #777;
+}
+
+/* Listas */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
+
+/* Enlaces */
+a {
+    color: #0077b6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
